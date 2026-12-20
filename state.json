@@ -1,4 +1,6 @@
 {
-  "earliest": "2027-07-05",
-  "days_in_window": []
+  "earliest": "2026-12-23",
+  "days_in_window": [
+    "2026-12-23"
+  ]
 }
